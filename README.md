@@ -2983,6 +2983,7 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 | [Woodpecker](https://developers.woodpecker.co/docs/mcp/connect-claude/) | Cold email campaigns, prospects and mailboxes. | Official (Woodpecker) | Remote · OAuth |
 | [UserJot](https://userjot.com/mcp) | Support, help articles and feature requests. | Official (UserJot) | Remote · OAuth |
 | [Dice](https://www.dice.com/about/mcp) | Tech jobs by role, company and location. | Official (Dice) | Remote |
+| [Leadsets](https://www.leadsets.ai/docs/mcp) | Search B2B contacts and companies, enrich records, verify work emails, and scrape public company pages. | Official (Leadsets) | Remote · API key |
 
 <details>
 <summary><b>Linear</b>: install</summary>
