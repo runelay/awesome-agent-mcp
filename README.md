@@ -1174,6 +1174,7 @@ devin mcp add knack https://mcp.knack.com/mcp
 | [Slite](https://slite.com/mcp) | Notes and your team's knowledge base. | Official (Slite) | Remote · OAuth |
 | [Astro Docs](https://docs.astro.build/en/guides/build-with-ai/) | Astro framework documentation. | Official (Astro) | Remote |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Search across research papers. | Official (Consensus) | Remote · OAuth |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com/blob/main/mcp/README.md) | Read-only medical guides, ICD-10/WHO ATC hubs, 60 clinical calculators, 52 health quizzes, and Vietnam BHYT facilities directory across 8 languages. | Official (HealthVietnam) | Remote |
 
 <details>
 <summary><b>Context7</b>: install</summary>
@@ -1463,6 +1464,51 @@ devin mcp add consensus https://mcp.consensus.app/mcp
   "mcpServers": {
     "consensus": {
       "url": "https://mcp.consensus.app/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>Health Vietnam</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Antigravity / Windsurf (generic Streamable HTTP)
+{
+  "mcpServers": {
+    "health-vietnam": {
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+```jsonc
+// VS Code / GitHub Copilot: .vscode/mcp.json
+{
+  "servers": {
+    "health-vietnam": {
+      "type": "http",
+      "url": "https://healthvietnam.com/mcp"
+    }
+  }
+}
+```
+
+```jsonc
+// Claude Desktop: claude_desktop_config.json (via mcp-remote)
+{
+  "mcpServers": {
+    "health-vietnam": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://healthvietnam.com/mcp"]
     }
   }
 }
