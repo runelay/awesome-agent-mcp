@@ -1355,5 +1355,14 @@
   "url": "https://mcp.consensus.app/mcp",
   "maint": "Official (Consensus)",
   "auth": "OAuth"
+ },
+ {
+  "id": "mooncatcherwire",
+  "name": "Mooncatcher Wire",
+  "cat": "Docs & knowledge",
+  "link": "https://www.mooncatcherwire.com/agents/",
+  "desc": "Live crypto news ranked by market impact, with search, topics and a daily digest.",
+  "url": "https://www.mooncatcherwire.com/mcp",
+  "maint": "Official (Mooncatcher Wire)"
  }
 ]
