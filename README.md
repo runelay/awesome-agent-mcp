@@ -1174,6 +1174,7 @@ devin mcp add knack https://mcp.knack.com/mcp
 | [Slite](https://slite.com/mcp) | Notes and your team's knowledge base. | Official (Slite) | Remote · OAuth |
 | [Astro Docs](https://docs.astro.build/en/guides/build-with-ai/) | Astro framework documentation. | Official (Astro) | Remote |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Search across research papers. | Official (Consensus) | Remote · OAuth |
+| [Enhanciar](https://enhanciar.in/mcp) | Ask cited questions over a team's Slack, email, docs and code, and draft tickets that a person approves in the app. | Official (Enhanciar) | Remote · API key in an `Authorization: Bearer` header |
 
 <details>
 <summary><b>Context7</b>: install</summary>
@@ -1470,6 +1471,29 @@ devin mcp add consensus https://mcp.consensus.app/mcp
 
 </details>
 
+<details>
+<summary><b>Enhanciar</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http enhanciar https://enhanciar.in/enhanciar/mcp/ --header "Authorization: Bearer $ENHANCIAR_API_KEY"
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Windsurf: .devin/mcp_config.json  |  VS Code/Copilot: same shape plus "type" (see client setup)
+{
+  "mcpServers": {
+    "enhanciar": {
+      "url": "https://enhanciar.in/enhanciar/mcp/",
+      "headers": {
+        "Authorization": "Bearer YOUR_ENHANCIAR_API_KEY"
+      }
+    }
+  }
+}
+```
+
+</details>
 
 ### Browser & web
 
