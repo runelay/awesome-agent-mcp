@@ -1748,6 +1748,7 @@ devin mcp add scrapfly https://mcp.scrapfly.io/mcp
 | [Whimsical](https://whimsical.com/integrations/mcp) | Flowcharts, mind maps and wireframes. | Official (Whimsical) | Remote · OAuth |
 | [Wix](https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp) | Sites, stores, bookings and CRM. | Official (Wix) | Remote · OAuth |
 | [WordPress.com](https://wordpress.com/ai/mcp/) | Sites, posts, pages, media and comments. | Official (Automattic) | Remote · OAuth |
+| [MartLLM](https://martllm.com/docs/mcp) | Image, video, music and speech generation on paid models, with a quote that caps the cost of each request. | Official (MartLLM) | Remote · OAuth |
 | [Magic Patterns](https://www.magicpatterns.com/docs/documentation/features/mcp-server/overview.md) | AI-made and edited interface designs. | Official (Magic Patterns) | Remote · OAuth |
 | [Agility CMS](https://agilitycms.com/docs/developers/agility-cms-mcp-server) | Site content, pages, models and assets. | Official (Agility CMS) | Remote · OAuth |
 | [Prismic](https://prismic.io/docs/ai) | Site content, assets and releases. | Official (Prismic) | Remote · OAuth |
@@ -2151,6 +2152,35 @@ devin mcp add wordpresscom https://public-api.wordpress.com/wpcom/v2/mcp/v1
   "mcpServers": {
     "wordpresscom": {
       "url": "https://public-api.wordpress.com/wpcom/v2/mcp/v1"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>MartLLM</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http martllm https://api.martllm.com/mcp/connect
+# Codex
+codex mcp add martllm --url https://api.martllm.com/mcp/connect
+# OpenCode
+opencode mcp add martllm --url https://api.martllm.com/mcp/connect
+# Gemini CLI
+gemini mcp add --transport http martllm https://api.martllm.com/mcp/connect
+# Windsurf (Devin CLI)
+devin mcp add martllm https://api.martllm.com/mcp/connect
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Windsurf: .devin/mcp_config.json  |  VS Code/Copilot: same shape plus "type" (see client setup)
+{
+  "mcpServers": {
+    "martllm": {
+      "url": "https://api.martllm.com/mcp/connect"
     }
   }
 }
