@@ -1736,6 +1736,7 @@ devin mcp add scrapfly https://mcp.scrapfly.io/mcp
 |---|---|---|---|
 | [Figma](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server) | Bring Figma frames and design context into code generation. | Official (Figma) | Remote · OAuth |
 | [Sanity](https://www.sanity.io/docs/ai/mcp-server) | Query and edit content and schemas in a Sanity project. | Official (Sanity) | Remote · OAuth |
+| [Sofia](https://docs.sofia-post.com/en/developers/mcp) | Draft and schedule social posts using images from a Sofia library. | Official (Sofia) | Remote · Streamable HTTP · OAuth |
 | [Webflow](https://webflow.com/blog/ai-mcp-servers) | Sites, pages and CMS collections. | Official (Webflow) | Remote · OAuth |
 | [CloudConvert](https://cloudconvert.com/docs/raw/integrations/mcp-server.md) | File conversion and optimization. | Official (CloudConvert) | Remote · OAuth |
 | [Felt](https://help.felt.com/felt-ai/mcp) | Maps, layers, elements and data sources. | Official (Felt) | Remote · OAuth |
