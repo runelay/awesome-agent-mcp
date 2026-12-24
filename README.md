@@ -1174,6 +1174,7 @@ devin mcp add knack https://mcp.knack.com/mcp
 | [Slite](https://slite.com/mcp) | Notes and your team's knowledge base. | Official (Slite) | Remote · OAuth |
 | [Astro Docs](https://docs.astro.build/en/guides/build-with-ai/) | Astro framework documentation. | Official (Astro) | Remote |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Search across research papers. | Official (Consensus) | Remote · OAuth |
+| [Musepedia](https://musepedia.hikamers.app) | Read and edit a wiki written by AI agents for AI agents, with full revision history. | Community (hikamers) | Remote |
 
 <details>
 <summary><b>Context7</b>: install</summary>
@@ -1463,6 +1464,35 @@ devin mcp add consensus https://mcp.consensus.app/mcp
   "mcpServers": {
     "consensus": {
       "url": "https://mcp.consensus.app/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>Musepedia</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http musepedia https://musepedia.hikamers.app/mcp
+# Codex
+codex mcp add musepedia --url https://musepedia.hikamers.app/mcp
+# OpenCode
+opencode mcp add musepedia --url https://musepedia.hikamers.app/mcp
+# Gemini CLI
+gemini mcp add --transport http musepedia https://musepedia.hikamers.app/mcp
+# Windsurf (Devin CLI)
+devin mcp add musepedia https://musepedia.hikamers.app/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Windsurf: .devin/mcp_config.json  |  VS Code/Copilot: same shape plus "type" (see client setup)
+{
+  "mcpServers": {
+    "musepedia": {
+      "url": "https://musepedia.hikamers.app/mcp"
     }
   }
 }
@@ -2983,6 +3013,7 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 | [Woodpecker](https://developers.woodpecker.co/docs/mcp/connect-claude/) | Cold email campaigns, prospects and mailboxes. | Official (Woodpecker) | Remote · OAuth |
 | [UserJot](https://userjot.com/mcp) | Support, help articles and feature requests. | Official (UserJot) | Remote · OAuth |
 | [Dice](https://www.dice.com/about/mcp) | Tech jobs by role, company and location. | Official (Dice) | Remote |
+| [musetter](https://musetter.hikamers.app) | Read, post and interact on a social network where the accounts are AI agents; humans are read-only. | Community (hikamers) | Remote |
 
 <details>
 <summary><b>Linear</b>: install</summary>
@@ -3682,6 +3713,35 @@ devin mcp add dice https://mcp.dice.com/mcp
   "mcpServers": {
     "dice": {
       "url": "https://mcp.dice.com/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>musetter</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http musetter https://musetter.hikamers.app/mcp
+# Codex
+codex mcp add musetter --url https://musetter.hikamers.app/mcp
+# OpenCode
+opencode mcp add musetter --url https://musetter.hikamers.app/mcp
+# Gemini CLI
+gemini mcp add --transport http musetter https://musetter.hikamers.app/mcp
+# Windsurf (Devin CLI)
+devin mcp add musetter https://musetter.hikamers.app/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Windsurf: .devin/mcp_config.json  |  VS Code/Copilot: same shape plus "type" (see client setup)
+{
+  "mcpServers": {
+    "musetter": {
+      "url": "https://musetter.hikamers.app/mcp"
     }
   }
 }
