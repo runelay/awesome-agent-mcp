@@ -2966,6 +2966,7 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 | [Slack](https://docs.slack.dev/ai/slack-mcp-server/) | Search and read channels and messages, and post when you allow it. | Official (Slack) | Remote · OAuth |
 | [Todoist](https://github.com/Doist/todoist-ai) | Manage Todoist tasks and projects. | Official (Doist) | Remote · OAuth |
 | [ClickUp](https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server) | Tasks, docs and chat in ClickUp. | Official (ClickUp) | Remote · OAuth |
+| [Autotouch AI](https://www.autotouch.ai/docs/api/connect-chatgpt-claude) | Research B2B accounts, enrich verified contacts across 5 providers, draft multichannel email/LinkedIn outreach with human-in-the-loop approval before it goes out, and sync with Attio & HubSpot. | Official (Autotouch AI) | Remote · Streamable HTTP · OAuth |
 | [Intercom](https://developers.intercom.com/docs/guides/mcp) | Read conversations and contacts from Intercom for support work. | Official (Intercom) | Remote · OAuth |
 | [Resend](https://github.com/resend/mcp-send-email) | Send and manage transactional email with Resend. | Official (Resend) | Remote · OAuth or API key |
 | [Airtable](https://github.com/domdomegg/airtable-mcp-server) | Read and write Airtable bases with a personal access token. | Community (domdomegg) | Local · needs `AIRTABLE_API_KEY` |
