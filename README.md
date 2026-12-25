@@ -2981,6 +2981,7 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 | [Common Room](https://www.commonroom.io/docs/using-common-room/mcp-server/) | Contacts, organizations, activities and segments. | Official (Common Room) | Remote · OAuth |
 | [MailerLite](https://developers.mailerlite.com/mcp) | Subscribers, groups, campaigns and automations. | Official (MailerLite) | Remote · OAuth |
 | [Woodpecker](https://developers.woodpecker.co/docs/mcp/connect-claude/) | Cold email campaigns, prospects and mailboxes. | Official (Woodpecker) | Remote · OAuth |
+| [LinkedCamp](https://docs.linkedcamp.com/mcp/overview) | LinkedIn and email campaigns, leads, inbox replies and reports. | Official (LinkedCamp) | Remote · OAuth or API key |
 | [UserJot](https://userjot.com/mcp) | Support, help articles and feature requests. | Official (UserJot) | Remote · OAuth |
 | [Dice](https://www.dice.com/about/mcp) | Tech jobs by role, company and location. | Official (Dice) | Remote |
 
@@ -3624,6 +3625,35 @@ devin mcp add woodpeckerco https://api.woodpecker.co/mcp/v1
   "mcpServers": {
     "woodpeckerco": {
       "url": "https://api.woodpecker.co/mcp/v1"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>LinkedCamp</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp
+# Codex
+codex mcp add linkedcamp --url https://mcp.linkedcamp.com/mcp
+# OpenCode
+opencode mcp add linkedcamp --url https://mcp.linkedcamp.com/mcp
+# Gemini CLI
+gemini mcp add --transport http linkedcamp https://mcp.linkedcamp.com/mcp
+# Windsurf (Devin CLI)
+devin mcp add linkedcamp https://mcp.linkedcamp.com/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Windsurf: .devin/mcp_config.json  |  VS Code/Copilot: same shape plus "type" (see client setup)
+{
+  "mcpServers": {
+    "linkedcamp": {
+      "url": "https://mcp.linkedcamp.com/mcp"
     }
   }
 }
