@@ -1483,6 +1483,7 @@ devin mcp add consensus https://mcp.consensus.app/mcp
 | [Tavily](https://github.com/tavily-ai/tavily-mcp) | Search, extract and crawl the web. | Official (Tavily) | Remote · OAuth |
 | [Bright Data](https://brightdata.com/ai/mcp-server) | Web search, scraping and browsing. | Official (Bright Data) | Remote · OAuth or API key |
 | [Scrapfly](https://scrapfly.io/docs/mcp/getting-started) | Scraping with anti-bot bypass and screenshots. | Official (Scrapfly) | Remote · OAuth |
+| [HProxy](https://github.com/hproxy-com/hproxy-mcp) | Free proxy list, live proxy checks and IP lookups for agents. | Official (HProxy) | Remote |
 
 <details>
 <summary><b>Playwright</b>: install</summary>
@@ -1722,6 +1723,29 @@ devin mcp add scrapfly https://mcp.scrapfly.io/mcp
   "mcpServers": {
     "scrapfly": {
       "url": "https://mcp.scrapfly.io/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>HProxy</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http hproxy https://mcp.hproxy.com/mcp
+# Gemini CLI (extension)
+gemini extensions install https://github.com/hproxy-com/hproxy-mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  VS Code/Copilot: .vscode/mcp.json as "servers" plus "type": "http"  |  Windsurf: ~/.codeium/windsurf/mcp_config.json with "serverUrl"
+{
+  "mcpServers": {
+    "hproxy": {
+      "url": "https://mcp.hproxy.com/mcp"
     }
   }
 }

@@ -1347,6 +1347,15 @@
   "auth": "OAuth"
  },
  {
+  "id": "hproxy",
+  "name": "HProxy",
+  "cat": "Browser & web",
+  "link": "https://github.com/hproxy-com/hproxy-mcp",
+  "desc": "Free proxy list, live proxy checks and IP lookups for agents.",
+  "url": "https://mcp.hproxy.com/mcp",
+  "maint": "Official (HProxy)"
+ },
+ {
   "id": "consensus",
   "name": "Consensus",
   "cat": "Docs & knowledge",
