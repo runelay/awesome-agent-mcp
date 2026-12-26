@@ -1270,6 +1270,16 @@
   "auth": "OAuth"
  },
  {
+  "id": "tokportal",
+  "name": "TokPortal",
+  "cat": "Design & content",
+  "link": "https://developers.tokportal.com/mcp",
+  "desc": "Schedule TikTok and Instagram posts on human-managed accounts and check how they performed.",
+  "url": "https://app.tokportal.com/api/ext/mcp",
+  "maint": "Official (TokPortal)",
+  "auth": "OAuth"
+ },
+ {
   "id": "astro-docs",
   "name": "Astro Docs",
   "cat": "Docs & knowledge",
