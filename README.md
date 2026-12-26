@@ -8,7 +8,7 @@
 
 **Curated MCP servers that work across coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, VS Code/Copilot and Windsurf) with copy-paste configs.**
 
-126 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
+127 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). TokPortal was checked on 2026-12-26. Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
 
 ## Contents
 
@@ -1751,6 +1751,7 @@ devin mcp add scrapfly https://mcp.scrapfly.io/mcp
 | [Magic Patterns](https://www.magicpatterns.com/docs/documentation/features/mcp-server/overview.md) | AI-made and edited interface designs. | Official (Magic Patterns) | Remote · OAuth |
 | [Agility CMS](https://agilitycms.com/docs/developers/agility-cms-mcp-server) | Site content, pages, models and assets. | Official (Agility CMS) | Remote · OAuth |
 | [Prismic](https://prismic.io/docs/ai) | Site content, assets and releases. | Official (Prismic) | Remote · OAuth |
+| [TokPortal](https://developers.tokportal.com/mcp) | Schedule TikTok and Instagram posts on human-managed accounts and check how they performed. | Official (TokPortal) | Remote · OAuth |
 
 <details>
 <summary><b>Figma</b>: install</summary>
@@ -2238,6 +2239,32 @@ devin mcp add prismic https://mcp.prismic.io/mcp
   "mcpServers": {
     "prismic": {
       "url": "https://mcp.prismic.io/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+
+<details>
+<summary><b>TokPortal</b>: install</summary>
+
+Sign in with OAuth. Choose read-only access to try a quote without placing an order. Ask for the upfront and recurring costs of one managed TikTok account in the US. Managed accounts are paid services.
+
+```bash
+# Claude Code
+claude mcp add --transport http tokportal https://app.tokportal.com/api/ext/mcp
+# Codex
+codex mcp add tokportal --url https://app.tokportal.com/api/ext/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Windsurf: .devin/mcp_config.json  |  VS Code/Copilot: same shape plus "type" (see client setup)
+{
+  "mcpServers": {
+    "tokportal": {
+      "url": "https://app.tokportal.com/api/ext/mcp"
     }
   }
 }
