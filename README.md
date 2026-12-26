@@ -1483,6 +1483,7 @@ devin mcp add consensus https://mcp.consensus.app/mcp
 | [Tavily](https://github.com/tavily-ai/tavily-mcp) | Search, extract and crawl the web. | Official (Tavily) | Remote · OAuth |
 | [Bright Data](https://brightdata.com/ai/mcp-server) | Web search, scraping and browsing. | Official (Bright Data) | Remote · OAuth or API key |
 | [Scrapfly](https://scrapfly.io/docs/mcp/getting-started) | Scraping with anti-bot bypass and screenshots. | Official (Scrapfly) | Remote · OAuth |
+| [HProxy](https://github.com/hproxy-com/hproxy-mcp) | Free proxy list, live proxy checks and IP lookups for agents. | Official (HProxy) | Remote |
 
 <details>
 <summary><b>Playwright</b>: install</summary>
