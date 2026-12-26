@@ -1730,6 +1730,29 @@ devin mcp add scrapfly https://mcp.scrapfly.io/mcp
 
 </details>
 
+<details>
+<summary><b>HProxy</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http hproxy https://mcp.hproxy.com/mcp
+# Gemini CLI (extension)
+gemini extensions install https://github.com/hproxy-com/hproxy-mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  VS Code/Copilot: .vscode/mcp.json as "servers" plus "type": "http"  |  Windsurf: ~/.codeium/windsurf/mcp_config.json with "serverUrl"
+{
+  "mcpServers": {
+    "hproxy": {
+      "url": "https://mcp.hproxy.com/mcp"
+    }
+  }
+}
+```
+
+</details>
+
 
 ### Design & content
 
