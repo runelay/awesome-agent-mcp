@@ -1333,9 +1333,23 @@
   "link": "https://www.useanvil.com/mcp/",
   "desc": "PDF filling, e-signatures and webforms.",
   "url": "https://mcp.useanvil.com",
-  "maint": "Official (Anvil)",
+      "maint": "Official (Anvil)",
   "auth": "OAuth"
  },
+ {
+
+
+
+  "id": "offhand",
+  "name": "Offhand AI",
+  "cat": "Productivity & comms",
+  "link": "https://github.com/offhandapp/offhand-mcp",
+  "desc": "Lets Claude, ChatGPT, Gemini, Codex and Grok Bot hand tasks to each other through one remote MCP server.",
+  "url": "https://offhandapp.com/mcp",
+  "maint": "Official (Offhand AI)",
+  "auth": "OAuth"
+ },
+
  {
   "id": "ipregistry",
   "name": "Ipregistry",

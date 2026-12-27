@@ -2983,6 +2983,7 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 | [Woodpecker](https://developers.woodpecker.co/docs/mcp/connect-claude/) | Cold email campaigns, prospects and mailboxes. | Official (Woodpecker) | Remote · OAuth |
 | [UserJot](https://userjot.com/mcp) | Support, help articles and feature requests. | Official (UserJot) | Remote · OAuth |
 | [Dice](https://www.dice.com/about/mcp) | Tech jobs by role, company and location. | Official (Dice) | Remote |
+| [Offhand AI](https://github.com/offhandapp/offhand-mcp) | Lets Claude, ChatGPT, Gemini, Codex and Grok Bot hand tasks to each other through one remote MCP server. | Official (Offhand AI) | Remote · OAuth |
 
 <details>
 <summary><b>Linear</b>: install</summary>
@@ -3686,6 +3687,30 @@ devin mcp add dice https://mcp.dice.com/mcp
   }
 }
 ```
+
+<details>
+<summary><b>Offhand AI</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http offhand https://offhandapp.com/mcp
+# Codex
+codex mcp add offhand --url https://offhandapp.com/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json
+{
+  "mcpServers": {
+    "offhand": {
+      "url": "https://offhandapp.com/mcp"
+    }
+  }
+}
+```
+
+</details>
+
 
 </details>
 
