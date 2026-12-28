@@ -1734,6 +1734,7 @@ devin mcp add scrapfly https://mcp.scrapfly.io/mcp
 
 | Server | What it does | Maintained by | Transport · auth |
 |---|---|---|---|
+| [APIMaster MCP](https://apimaster.ai/mcp/setup) | Generate images and videos and retrieve render jobs by task ID. Generation is billed per use. | Official (APIMaster) | Remote · OAuth |
 | [Figma](https://help.figma.com/hc/en-us/articles/32132100833559-Guide-to-the-Figma-MCP-server) | Bring Figma frames and design context into code generation. | Official (Figma) | Remote · OAuth |
 | [Sanity](https://www.sanity.io/docs/ai/mcp-server) | Query and edit content and schemas in a Sanity project. | Official (Sanity) | Remote · OAuth |
 | [Webflow](https://webflow.com/blog/ai-mcp-servers) | Sites, pages and CMS collections. | Official (Webflow) | Remote · OAuth |
@@ -1751,6 +1752,33 @@ devin mcp add scrapfly https://mcp.scrapfly.io/mcp
 | [Magic Patterns](https://www.magicpatterns.com/docs/documentation/features/mcp-server/overview.md) | AI-made and edited interface designs. | Official (Magic Patterns) | Remote · OAuth |
 | [Agility CMS](https://agilitycms.com/docs/developers/agility-cms-mcp-server) | Site content, pages, models and assets. | Official (Agility CMS) | Remote · OAuth |
 | [Prismic](https://prismic.io/docs/ai) | Site content, assets and releases. | Official (Prismic) | Remote · OAuth |
+
+<details>
+<summary><b>APIMaster MCP</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http --scope user apimaster https://apimaster.ai/mcp
+# Codex
+codex mcp add apimaster --url https://apimaster.ai/mcp
+codex mcp login apimaster
+```
+
+Cursor:
+
+```json
+{
+  "mcpServers": {
+    "apimaster": {
+      "url": "https://apimaster.ai/mcp"
+    }
+  }
+}
+```
+
+Complete browser authorization in your client. [Setup and connected clients](https://apimaster.ai/mcp/setup).
+
+</details>
 
 <details>
 <summary><b>Figma</b>: install</summary>
