@@ -1174,6 +1174,33 @@ devin mcp add knack https://mcp.knack.com/mcp
 | [Slite](https://slite.com/mcp) | Notes and your team's knowledge base. | Official (Slite) | Remote · OAuth |
 | [Astro Docs](https://docs.astro.build/en/guides/build-with-ai/) | Astro framework documentation. | Official (Astro) | Remote |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Search across research papers. | Official (Consensus) | Remote · OAuth |
+| [QuoteMem](https://github.com/QuoteMem/QuoteMem) | Recalls decisions with their source quotes and prior versions. | Official (QuoteMem) | Local stdio · local service token |
+
+<details>
+<summary><b>QuoteMem</b>: install</summary>
+
+Install with Node.js 20.3+ and uv available. Configure a chat model before starting the client. Hosted models may incur charges.
+
+```bash
+npm install -g quotemem@latest
+npx quotemem setup
+```
+
+Cursor and Gemini CLI
+
+```json
+{ "mcpServers": { "quotemem": { "command": "quotemem-mcp" } } }
+```
+
+Codex
+
+```toml
+[mcp_servers.quotemem]
+command = "quotemem-mcp"
+```
+
+</details>
+
 
 <details>
 <summary><b>Context7</b>: install</summary>
