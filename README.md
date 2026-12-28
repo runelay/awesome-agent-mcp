@@ -2511,6 +2511,7 @@ devin mcp add dodopayments https://mcp.dodopayments.com/mcp
 | [Honeycomb](https://docs.honeycomb.io/integrations/mcp/configuration-guide) | Datasets, queries, SLOs and triggers. | Official (Honeycomb) | Remote · OAuth |
 | [Logfire](https://pydantic.dev/docs/logfire/guides/mcp-server/) | Traces and metrics with SQL, dashboards and alerts. | Official (Pydantic) | Remote · OAuth |
 | [Amplitude](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) | Charts, events, users and experiments. | Official (Amplitude) | Remote · OAuth |
+| [CorpusIQ](https://www.corpusiq.io/mcp) | Answers read-only, source-cited business questions across connected systems such as Stripe, Shopify, QuickBooks, HubSpot, GA4 and Klaviyo. | Official (CorpusIQ) | Remote · OAuth |
 
 <details>
 <summary><b>Sentry</b>: install</summary>
@@ -2954,6 +2955,35 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 
 </details>
 
+
+<details>
+<summary><b>CorpusIQ</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http corpusiq https://mcp2.corpusiq.io/mcp
+# Codex
+codex mcp add corpusiq --url https://mcp2.corpusiq.io/mcp
+# OpenCode
+opencode mcp add corpusiq --url https://mcp2.corpusiq.io/mcp
+# Gemini CLI
+gemini mcp add --transport http corpusiq https://mcp2.corpusiq.io/mcp
+# Windsurf (Devin CLI)
+devin mcp add corpusiq https://mcp2.corpusiq.io/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Windsurf: .devin/mcp_config.json  |  VS Code/Copilot: same shape plus "type" (see client setup)
+{
+  "mcpServers": {
+    "corpusiq": {
+      "url": "https://mcp2.corpusiq.io/mcp"
+    }
+  }
+}
+```
+
+</details>
 
 ### Productivity & comms
 

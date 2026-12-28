@@ -1355,5 +1355,15 @@
   "url": "https://mcp.consensus.app/mcp",
   "maint": "Official (Consensus)",
   "auth": "OAuth"
+ },
+ {
+  "id": "corpusiq",
+  "name": "CorpusIQ",
+  "cat": "Observability",
+  "link": "https://www.corpusiq.io/mcp",
+  "desc": "Answers read-only, source-cited business questions across connected systems such as Stripe, Shopify, QuickBooks, HubSpot, GA4 and Klaviyo.",
+  "url": "https://mcp2.corpusiq.io/mcp",
+  "maint": "Official (CorpusIQ)",
+  "auth": "OAuth"
  }
 ]
