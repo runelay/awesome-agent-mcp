@@ -2959,6 +2959,7 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 
 | Server | What it does | Maintained by | Transport · auth |
 |---|---|---|---|
+| [Coherta](https://github.com/Coherta/cursor) | Review sales campaigns, lead lists and LinkedIn engagement with Coherta Extended. | Official (Coherta) | Remote · OAuth |
 | [Linear](https://linear.app/docs/mcp) | Find, create and update Linear issues, projects and comments. | Official (Linear) | Remote · OAuth |
 | [Notion](https://developers.notion.com/docs/mcp) | Search and edit Notion pages and databases. | Official (Notion) | Remote · OAuth |
 | [Atlassian (Jira & Confluence)](https://support.atlassian.com/atlassian-ai-gateway/docs/get-started-with-the-atlassian-remote-mcp-server/) | Jira and Confluence through Atlassian's remote server. | Official (Atlassian) | Remote · OAuth |
@@ -2983,6 +2984,30 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 | [Woodpecker](https://developers.woodpecker.co/docs/mcp/connect-claude/) | Cold email campaigns, prospects and mailboxes. | Official (Woodpecker) | Remote · OAuth |
 | [UserJot](https://userjot.com/mcp) | Support, help articles and feature requests. | Official (UserJot) | Remote · OAuth |
 | [Dice](https://www.dice.com/about/mcp) | Tech jobs by role, company and location. | Official (Dice) | Remote |
+
+<details>
+<summary><b>Coherta</b>: install</summary>
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json
+{
+  "mcpServers": {
+    "coherta": {
+      "url": "https://mcp.coherta.com/mcp"
+    }
+  }
+}
+```
+
+```toml
+# Codex: ~/.codex/config.toml
+[mcp_servers.coherta]
+url = "https://mcp.coherta.com/mcp"
+```
+
+Sign in with OAuth using a Coherta account with MCP access. In Codex, run `codex mcp login coherta`. Confirm campaign changes and message recipients before allowing writes.
+
+</details>
 
 <details>
 <summary><b>Linear</b>: install</summary>
