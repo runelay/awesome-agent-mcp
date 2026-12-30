@@ -2258,6 +2258,7 @@ devin mcp add prismic https://mcp.prismic.io/mcp
 | [Mercury](https://docs.mercury.com/reference/books-mcp-setup) | Accounts, balances, transactions and cards (read-only). | Official (Mercury) | Remote · OAuth |
 | [PocketSmith](https://developers.pocketsmith.com/docs/pocketsmith-mcp-server.md) | Accounts, transactions, categories and budgets. | Official (PocketSmith) | Remote · OAuth |
 | [Dodo Payments](https://docs.dodopayments.com/developer-resources/mcp-server) | Payments, subscriptions, customers and refunds. | Official (Dodo Payments) | Remote · OAuth |
+| [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) | Stripe chargeback and dispute workflow: inspect disputes, gather evidence, and review responses. | Official (ChargebackDesk) | Remote · OAuth |
 
 <details>
 <summary><b>Stripe</b>: install</summary>
@@ -2491,6 +2492,35 @@ devin mcp add dodopayments https://mcp.dodopayments.com/mcp
 
 </details>
 
+
+<details>
+<summary><b>ChargebackDesk</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http chargebackdesk https://app.thechargebackdesk.com/mcp
+# Codex
+codex mcp add chargebackdesk --url https://app.thechargebackdesk.com/mcp
+# OpenCode
+opencode mcp add chargebackdesk --url https://app.thechargebackdesk.com/mcp
+# Gemini CLI
+gemini mcp add --transport http chargebackdesk https://app.thechargebackdesk.com/mcp
+# Windsurf (Devin CLI)
+devin mcp add chargebackdesk https://app.thechargebackdesk.com/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Windsurf: .devin/mcp_config.json  |  VS Code/Copilot: same shape plus "type" (see client setup)
+{
+  "mcpServers": {
+    "chargebackdesk": {
+      "url": "https://app.thechargebackdesk.com/mcp"
+    }
+  }
+}
+```
+
+</details>
 
 ### Observability
 
