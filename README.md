@@ -8,7 +8,7 @@
 
 **Curated MCP servers that work across coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, VS Code/Copilot and Windsurf) with copy-paste configs.**
 
-126 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
+127 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). The Altworthy endpoint and setup guide were checked on 2026-12-30. Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
 
 ## Contents
 
@@ -1174,6 +1174,7 @@ devin mcp add knack https://mcp.knack.com/mcp
 | [Slite](https://slite.com/mcp) | Notes and your team's knowledge base. | Official (Slite) | Remote · OAuth |
 | [Astro Docs](https://docs.astro.build/en/guides/build-with-ai/) | Astro framework documentation. | Official (Astro) | Remote |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Search across research papers. | Official (Consensus) | Remote · OAuth |
+| [Altworthy](https://altworthy.com/agents) | Find alternatives to Big Tech apps and compare their owners, prices and licenses with dated sources. | Official (Altworthy) | Remote · Free lookups, OAuth 2.1 for submissions, corrections and status |
 
 <details>
 <summary><b>Context7</b>: install</summary>
@@ -1470,6 +1471,32 @@ devin mcp add consensus https://mcp.consensus.app/mcp
 
 </details>
 
+
+<details>
+<summary><b>Altworthy</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http altworthy https://altworthy.com/mcp
+# Codex
+codex mcp add altworthy --url https://altworthy.com/mcp
+# Gemini CLI
+gemini extensions install https://github.com/robertkeus/altworthy-mcp
+```
+
+```jsonc
+// VS Code: .vscode/mcp.json
+{
+  "servers": {
+    "altworthy": {
+      "type": "http",
+      "url": "https://altworthy.com/mcp"
+    }
+  }
+}
+```
+
+</details>
 
 ### Browser & web
 

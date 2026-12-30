@@ -1355,5 +1355,15 @@
   "url": "https://mcp.consensus.app/mcp",
   "maint": "Official (Consensus)",
   "auth": "OAuth"
+ },
+ {
+  "id": "altworthy",
+  "name": "Altworthy",
+  "cat": "Docs & knowledge",
+  "link": "https://altworthy.com/agents",
+  "desc": "Find alternatives to Big Tech apps and compare their owners, prices and licenses with dated sources.",
+  "url": "https://altworthy.com/mcp",
+  "maint": "Official (Altworthy)",
+  "auth": "Free lookups, OAuth 2.1 for submissions, corrections and status"
  }
 ]
