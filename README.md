@@ -1483,7 +1483,7 @@ devin mcp add consensus https://mcp.consensus.app/mcp
 | [Tavily](https://github.com/tavily-ai/tavily-mcp) | Search, extract and crawl the web. | Official (Tavily) | Remote · OAuth |
 | [Bright Data](https://brightdata.com/ai/mcp-server) | Web search, scraping and browsing. | Official (Bright Data) | Remote · OAuth or API key |
 | [Scrapfly](https://scrapfly.io/docs/mcp/getting-started) | Scraping with anti-bot bypass and screenshots. | Official (Scrapfly) | Remote · OAuth |
-| The [Jobs API](https://github.com/thejobsapi/mcp-server) | Search job postings by title and location and return application links. | Official (The Jobs API) | Local · no key for the US sample |
+| [thejobsapi/mcp-server](https://github.com/thejobsapi/mcp-server) | Search job postings by title and location and return application links. | Official (The [Jobs API](https://thejobsapi.com)) | Local · no key for the US sample |
 
 <details>
 <summary><b>Playwright</b>: install</summary>
