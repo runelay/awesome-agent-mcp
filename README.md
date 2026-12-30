@@ -8,7 +8,7 @@
 
 **Curated MCP servers that work across coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, VS Code/Copilot and Windsurf) with copy-paste configs.**
 
-126 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
+127 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
 
 ## Contents
 
@@ -1483,6 +1483,7 @@ devin mcp add consensus https://mcp.consensus.app/mcp
 | [Tavily](https://github.com/tavily-ai/tavily-mcp) | Search, extract and crawl the web. | Official (Tavily) | Remote · OAuth |
 | [Bright Data](https://brightdata.com/ai/mcp-server) | Web search, scraping and browsing. | Official (Bright Data) | Remote · OAuth or API key |
 | [Scrapfly](https://scrapfly.io/docs/mcp/getting-started) | Scraping with anti-bot bypass and screenshots. | Official (Scrapfly) | Remote · OAuth |
+| The [Jobs API](https://github.com/thejobsapi/mcp-server) | Search job postings by title and location and return application links. | Official (The Jobs API) | Local · no key for the US sample |
 
 <details>
 <summary><b>Playwright</b>: install</summary>
@@ -1722,6 +1723,34 @@ devin mcp add scrapfly https://mcp.scrapfly.io/mcp
   "mcpServers": {
     "scrapfly": {
       "url": "https://mcp.scrapfly.io/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>The Jobs API</b>: install</summary>
+
+Requires Node.js 20 or later. The daily US sample works without an account.
+
+```bash
+# Claude Code
+claude mcp add --transport stdio thejobsapi -- npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json
+{
+  "mcpServers": {
+    "thejobsapi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz",
+        "thejobsapi-mcp"
+      ]
     }
   }
 }

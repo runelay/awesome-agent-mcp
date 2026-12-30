@@ -1355,5 +1355,19 @@
   "url": "https://mcp.consensus.app/mcp",
   "maint": "Official (Consensus)",
   "auth": "OAuth"
+ },
+ {
+  "id": "thejobsapi",
+  "name": "The Jobs API",
+  "cat": "Browser & web",
+  "link": "https://github.com/thejobsapi/mcp-server",
+  "desc": "Search job postings by title and location and return application links.",
+  "cmd": [
+   "npx",
+   "-y",
+   "--package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz",
+   "thejobsapi-mcp"
+  ],
+  "maint": "Official (The Jobs API)"
  }
 ]
