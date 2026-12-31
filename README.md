@@ -8,7 +8,7 @@
 
 **Curated MCP servers that work across coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, VS Code/Copilot and Windsurf) with copy-paste configs.**
 
-126 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
+127 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
 
 ## Contents
 
@@ -1174,6 +1174,7 @@ devin mcp add knack https://mcp.knack.com/mcp
 | [Slite](https://slite.com/mcp) | Notes and your team's knowledge base. | Official (Slite) | Remote · OAuth |
 | [Astro Docs](https://docs.astro.build/en/guides/build-with-ai/) | Astro framework documentation. | Official (Astro) | Remote |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Search across research papers. | Official (Consensus) | Remote · OAuth |
+| [Remembrance](https://remembrance.dev/docs/remembrancer#opt-mcp) | Lets coding agents search a hosted registry for reviewed skills and read the steps for a task. | Official (DreamArk) | Remote |
 
 <details>
 <summary><b>Context7</b>: install</summary>
@@ -1463,6 +1464,35 @@ devin mcp add consensus https://mcp.consensus.app/mcp
   "mcpServers": {
     "consensus": {
       "url": "https://mcp.consensus.app/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>Remembrance</b>: install</summary>
+
+Public skills need no account. A search sends the task description to remembrance.dev. Skip this if you already use the Remembrance plugin, which brings its own server.
+
+```bash
+# Claude Code
+claude mcp add --transport http remembrance https://remembrance.dev/api/mcp
+```
+
+```toml
+# Codex: ~/.codex/config.toml
+[mcp_servers.remembrance]
+url = "https://remembrance.dev/api/mcp"
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json
+{
+  "mcpServers": {
+    "remembrance": {
+      "url": "https://remembrance.dev/api/mcp"
     }
   }
 }
