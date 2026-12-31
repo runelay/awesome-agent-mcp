@@ -309,6 +309,7 @@ devin mcp add fetch -- uvx mcp-server-fetch
 | [Jam](https://jam.dev/docs/jam-mcp) | Bug reports, recordings, logs and requests. | Official (Jam) | Remote · OAuth |
 | [Anvil](https://www.useanvil.com/mcp/) | PDF filling, e-signatures and webforms. | Official (Anvil) | Remote · OAuth |
 | [Ipregistry](https://ipregistry.co/docs/mcp) | IP geolocation and network data. | Official (Ipregistry) | Remote · OAuth |
+| [Zipline](https://zipline.fast/docs/mcp) | Find failed GitHub Actions runs, read job logs and rerun jobs. | Official (Zipline) | Remote · OAuth |
 
 <details>
 <summary><b>GitHub</b>: install</summary>
@@ -708,6 +709,29 @@ devin mcp add ipregistry https://mcp.ipregistry.co/mcp
   "mcpServers": {
     "ipregistry": {
       "url": "https://mcp.ipregistry.co/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>Zipline</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http zipline https://zipline.fast/mcp
+# Codex
+codex mcp add zipline --url https://zipline.fast/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json  |  Windsurf: .devin/mcp_config.json  |  VS Code/Copilot: same shape plus "type" (see client setup)
+{
+  "mcpServers": {
+    "zipline": {
+      "url": "https://zipline.fast/mcp"
     }
   }
 }
