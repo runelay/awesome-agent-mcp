@@ -1355,5 +1355,15 @@
   "url": "https://mcp.consensus.app/mcp",
   "maint": "Official (Consensus)",
   "auth": "OAuth"
+ },
+ {
+  "id": "remembrance",
+  "name": "Remembrance",
+  "cat": "Docs & knowledge",
+  "link": "https://remembrance.dev/docs/remembrancer#opt-mcp",
+  "desc": "Lets coding agents search a hosted registry for reviewed skills and read the steps for a task.",
+  "url": "https://remembrance.dev/api/mcp",
+  "maint": "Official (DreamArk)",
+  "note": "Public skills need no account. A search sends the task description to remembrance.dev. Skip this if you already use the Remembrance plugin, which brings its own server."
  }
 ]
