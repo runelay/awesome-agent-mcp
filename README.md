@@ -1174,6 +1174,7 @@ devin mcp add knack https://mcp.knack.com/mcp
 | [Slite](https://slite.com/mcp) | Notes and your team's knowledge base. | Official (Slite) | Remote · OAuth |
 | [Astro Docs](https://docs.astro.build/en/guides/build-with-ai/) | Astro framework documentation. | Official (Astro) | Remote |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Search across research papers. | Official (Consensus) | Remote · OAuth |
+| [PlugMCP directory](https://github.com/plugmcp-ai/plugmcp-mcp) | Lets an agent search MCP servers and agent skills, compare them, and get install configs for its client. | Official (PlugMCP) | Remote · optional API key |
 
 <details>
 <summary><b>Context7</b>: install</summary>
@@ -1463,6 +1464,53 @@ devin mcp add consensus https://mcp.consensus.app/mcp
   "mcpServers": {
     "consensus": {
       "url": "https://mcp.consensus.app/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+
+<details>
+<summary><b>PlugMCP directory</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http plugmcp https://plugmcp.ai/mcp-server
+# Codex
+codex mcp add plugmcp --url https://plugmcp.ai/mcp-server
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json
+{
+  "mcpServers": {
+    "plugmcp": {
+      "url": "https://plugmcp.ai/mcp-server"
+    }
+  }
+}
+```
+
+```jsonc
+// VS Code: .vscode/mcp.json
+{
+  "servers": {
+    "plugmcp": {
+      "type": "http",
+      "url": "https://plugmcp.ai/mcp-server"
+    }
+  }
+}
+```
+
+```json
+// Windsurf: ~/.codeium/windsurf/mcp_config.json
+{
+  "mcpServers": {
+    "plugmcp": {
+      "serverUrl": "https://plugmcp.ai/mcp-server"
     }
   }
 }
