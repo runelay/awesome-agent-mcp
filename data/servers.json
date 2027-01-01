@@ -1355,5 +1355,14 @@
   "url": "https://mcp.consensus.app/mcp",
   "maint": "Official (Consensus)",
   "auth": "OAuth"
+ },
+ {
+  "id": "shelf-travel",
+  "name": "Shelf Travel",
+  "cat": "Productivity & comms",
+  "link": "https://tripshelf.pages.dev/connect/",
+  "desc": "Day-by-day trip plans in Korea and 21 other countries, with cost estimates, duty-free rules and booking links.",
+  "url": "https://tripshelf.pages.dev/mcp/all",
+  "maint": "Official (Shelf Travel)"
  }
 ]

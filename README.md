@@ -2983,6 +2983,7 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 | [Woodpecker](https://developers.woodpecker.co/docs/mcp/connect-claude/) | Cold email campaigns, prospects and mailboxes. | Official (Woodpecker) | Remote · OAuth |
 | [UserJot](https://userjot.com/mcp) | Support, help articles and feature requests. | Official (UserJot) | Remote · OAuth |
 | [Dice](https://www.dice.com/about/mcp) | Tech jobs by role, company and location. | Official (Dice) | Remote |
+| [Shelf Travel](https://tripshelf.pages.dev/connect/) | Day-by-day trip plans in Korea and 21 other countries, with cost estimates, duty-free rules and booking links. | Official (Shelf Travel) | Remote |
 
 <details>
 <summary><b>Linear</b>: install</summary>
@@ -3682,6 +3683,27 @@ devin mcp add dice https://mcp.dice.com/mcp
   "mcpServers": {
     "dice": {
       "url": "https://mcp.dice.com/mcp"
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary><b>Shelf Travel</b>: install</summary>
+
+```bash
+# Claude Code
+claude mcp add --transport http shelf-travel https://tripshelf.pages.dev/mcp/all
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json
+{
+  "mcpServers": {
+    "shelf-travel": {
+      "url": "https://tripshelf.pages.dev/mcp/all"
     }
   }
 }
