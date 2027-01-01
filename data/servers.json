@@ -1355,5 +1355,14 @@
   "url": "https://mcp.consensus.app/mcp",
   "maint": "Official (Consensus)",
   "auth": "OAuth"
+ },
+ {
+  "id": "plugmcp-directory",
+  "name": "PlugMCP directory",
+  "cat": "Docs & knowledge",
+  "link": "https://github.com/plugmcp-ai/plugmcp-mcp",
+  "desc": "Lets an agent search MCP servers and agent skills, compare them, and get install configs for its client.",
+  "url": "https://plugmcp.ai/mcp-server",
+  "maint": "Official (PlugMCP)"
  }
 ]
