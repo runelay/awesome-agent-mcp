@@ -8,7 +8,7 @@
 
 **Curated MCP servers that work across coding agents (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, VS Code/Copilot and Windsurf) with copy-paste configs.**
 
-126 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
+127 servers in 10 categories. The first 52 were checked against the maintainer's own README or docs on 2026-12-14: the link exists, the install command or remote URL is the one they publish, and the project is not archived. The 74 remote servers added on 2026-12-16 were checked on that day: the link returns 200 and shows the exact remote URL, and the URL answers like an MCP server (HTTP 200, or 401 with an OAuth challenge). Anything we could not verify was left out. Prefer remote servers with OAuth when the maintainer offers one: no key sits in a file on your disk.
 
 ## Contents
 
@@ -2983,6 +2983,7 @@ devin mcp add amplitude https://mcp.amplitude.com/mcp
 | [Woodpecker](https://developers.woodpecker.co/docs/mcp/connect-claude/) | Cold email campaigns, prospects and mailboxes. | Official (Woodpecker) | Remote · OAuth |
 | [UserJot](https://userjot.com/mcp) | Support, help articles and feature requests. | Official (UserJot) | Remote · OAuth |
 | [Dice](https://www.dice.com/about/mcp) | Tech jobs by role, company and location. | Official (Dice) | Remote |
+| [obop](https://github.com/SpaceCorps/obop) | Look up CRM leads and request approval to post invoices. | Official (SpaceCorps) | Local · needs `OBOP_TOKEN` and `OBOP_DATABASE_URL` |
 
 <details>
 <summary><b>Linear</b>: install</summary>
@@ -3689,6 +3690,61 @@ devin mcp add dice https://mcp.dice.com/mcp
 
 </details>
 
+
+<details>
+<summary><b>obop</b>: install</summary>
+
+Install the [obop binary](https://github.com/SpaceCorps/obop/releases) on a machine with access to the instance database. Replace the executable and SQLite paths below. Set `OBOP_TOKEN` to a scoped agent token in the environment that starts the client.
+
+Codex CLI (`~/.codex/config.toml`):
+
+```toml
+[mcp_servers.obop]
+command = "/usr/local/bin/obop"
+args = ["mcp"]
+env_vars = ["OBOP_TOKEN"]
+
+[mcp_servers.obop.env]
+OBOP_DATABASE_URL = "sqlite:///home/me/obop.db"
+```
+
+Claude Code (`.mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "obop": {
+      "type": "stdio",
+      "command": "/usr/local/bin/obop",
+      "args": ["mcp"],
+      "env": {
+        "OBOP_TOKEN": "${OBOP_TOKEN}",
+        "OBOP_DATABASE_URL": "sqlite:///home/me/obop.db"
+      }
+    }
+  }
+}
+```
+
+Cursor (`.cursor/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "obop": {
+      "type": "stdio",
+      "command": "/usr/local/bin/obop",
+      "args": ["mcp"],
+      "env": {
+        "OBOP_TOKEN": "${env:OBOP_TOKEN}",
+        "OBOP_DATABASE_URL": "sqlite:///Users/me/obop.db"
+      }
+    }
+  }
+}
+```
+
+</details>
 
 ### Cloud & infra
 
