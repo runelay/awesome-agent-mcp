@@ -1355,5 +1355,22 @@
   "url": "https://mcp.consensus.app/mcp",
   "maint": "Official (Consensus)",
   "auth": "OAuth"
+ },
+ {
+  "id": "obop",
+  "name": "obop",
+  "cat": "Productivity & comms",
+  "link": "https://github.com/SpaceCorps/obop",
+  "desc": "Look up CRM leads and request approval to post invoices.",
+  "cmd": [
+   "/usr/local/bin/obop",
+   "mcp"
+  ],
+  "env": [
+   "OBOP_TOKEN",
+   "OBOP_DATABASE_URL"
+  ],
+  "maint": "Official (SpaceCorps)",
+  "note": "Requires the obop binary, access to the instance database and a scoped agent token."
  }
 ]
