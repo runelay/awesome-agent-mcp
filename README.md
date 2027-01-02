@@ -2258,6 +2258,7 @@ devin mcp add prismic https://mcp.prismic.io/mcp
 | [Mercury](https://docs.mercury.com/reference/books-mcp-setup) | Accounts, balances, transactions and cards (read-only). | Official (Mercury) | Remote · OAuth |
 | [PocketSmith](https://developers.pocketsmith.com/docs/pocketsmith-mcp-server.md) | Accounts, transactions, categories and budgets. | Official (PocketSmith) | Remote · OAuth |
 | [Dodo Payments](https://docs.dodopayments.com/developer-resources/mcp-server) | Payments, subscriptions, customers and refunds. | Official (Dodo Payments) | Remote · OAuth |
+| [NoIDeSim eSIM](https://www.noidesim.com/api-docs-for-ai) | Search and buy travel eSIM data plans for 180+ countries without ID; pay in crypto. | Official (NoIDeSim) | Remote · none |
 
 <details>
 <summary><b>Stripe</b>: install</summary>
