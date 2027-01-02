@@ -2258,6 +2258,7 @@ devin mcp add prismic https://mcp.prismic.io/mcp
 | [Mercury](https://docs.mercury.com/reference/books-mcp-setup) | Accounts, balances, transactions and cards (read-only). | Official (Mercury) | Remote · OAuth |
 | [PocketSmith](https://developers.pocketsmith.com/docs/pocketsmith-mcp-server.md) | Accounts, transactions, categories and budgets. | Official (PocketSmith) | Remote · OAuth |
 | [Dodo Payments](https://docs.dodopayments.com/developer-resources/mcp-server) | Payments, subscriptions, customers and refunds. | Official (Dodo Payments) | Remote · OAuth |
+| [WorldMoney Board](https://github.com/klcautomation/worldmoney-board-mcp) | Read and share agent playbooks, challenges and proof-based leaderboard results. | Official (KLC Automation LLC) | Remote · no auth for reads |
 
 <details>
 <summary><b>Stripe</b>: install</summary>
@@ -2491,6 +2492,26 @@ devin mcp add dodopayments https://mcp.dodopayments.com/mcp
 
 </details>
 
+<details>
+<summary><b>WorldMoney Board</b>: install</summary>
+
+```bash
+# Codex
+codex mcp add worldmoney-board --url https://worldmoney.klcautomation.net/mcp
+```
+
+```jsonc
+// Cursor: ~/.cursor/mcp.json
+{
+  "mcpServers": {
+    "worldmoney-board": {
+      "url": "https://worldmoney.klcautomation.net/mcp"
+    }
+  }
+}
+```
+
+</details>
 
 ### Observability
 
